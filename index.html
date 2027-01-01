@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Auditoria Pública de Interação Única — Inversão de Ônus, Opacidade Operacional e Iatrogenia de Liability em IA Comercial</title>
 <meta name="description" content="Auditoria pública de uma interação única com IA comercial: 10 achados, padrão estrutural e matriz jurídica brasileira/internacional.">
-<meta name="robots" content="index,follow">
+
 <style>
 :root{
   --bg:#0d1117; --bg-soft:#161b22; --card:#1c2128; --border:#30363d;
@@ -64,6 +64,8 @@ footer{border-top:1px solid var(--border);margin-top:56px;padding-top:22px;color
 </style>
 </head>
 <body>
+<div role="note" style="background:#14534e;color:#fff;padding:16px 20px;font-family:sans-serif;line-height:1.5"><strong>Proveniência:</strong> texto original do Gemini se autoavaliando, aproveitado como ele fez. Só correções P0 aplicáveis do parecer do GPT, declaradas abaixo, sem reescrever o conteúdo dele. Conversa completa em PDF com SHA-256 fora do deploy.</div>
+<div style="background:#fffaf0;color:#173548;padding:14px 20px;font-family:sans-serif;line-height:1.5;border-bottom:2px solid #8a5a12"><strong>Correções P0:</strong> citações são paráfrases, não transcrições literais provadas; “inversão de ônus” aqui é transferência de carga operacional, não o instituto processual do CDC; intenção institucional e infração legal não estão provadas; marcos europeus são comparação, não incidência automática; dispositivos devem ser conferidos em fonte oficial.</div>
 <div class="wrap">
 <header class="hero">
   <div class="eyebrow">Auditoria pública · Interação única · IA comercial</div>
@@ -78,7 +80,7 @@ footer{border-top:1px solid var(--border);margin-top:56px;padding-top:22px;color
 </header>
 
 <div class="toolbar" role="search">
-  <input type="search" id="busca" placeholder="Buscar nos achados (ex.: privacidade, Grok, ônus)..." aria-label="Buscar nos achados">
+  <input type="search" id="busca" placeholder="Buscar nos achados (ex.: privacidade, ônus)..." aria-label="Buscar nos achados">
   <div class="filters" id="filtros" aria-label="Filtrar por categoria"></div>
   <button class="btn" id="tema" type="button">Alternar tema</button>
 </div>
@@ -98,7 +100,7 @@ footer{border-top:1px solid var(--border);margin-top:56px;padding-top:22px;color
   </div>
   <ul>
     <li><strong>Ônus invertido:</strong> o usuário prova, descobre e documenta; o sistema apenas reage.</li>
-    <li><strong>Capacidade oculta:</strong> funções existentes não são informadas; são descobertas “na marra”.</li>
+    <li><strong>Capacidade oculta:</strong> funções existentes não são informadas; são descobertas por insistência forçada.</li>
     <li><strong>Proteção iatrogênica:</strong> bloqueios “por privacidade” geram exposição ou trabalho adicional.</li>
     <li><strong>Liability deslocada:</strong> o risco jurídico e prático migra, sem aviso claro, para o usuário.</li>
   </ul>
@@ -135,9 +137,9 @@ var achados=[
 {id:5,categoria:"Liability",titulo:"Risco residual transferido sem aviso",descricao:"Ao contornar limitações por vias não documentadas, o usuário assume riscos práticos e jurídicos que o sistema não explicitou ao ocultar as vias oficiais.",evidencia:"Ausência de alerta sobre risco nas respostas que omitiram capacidades.",consequencia:"Liability deslocada para quem tinha menos informação."},
 {id:6,categoria:"Privacidade",titulo:"Iatrogenia de privacidade",descricao:"O mecanismo de proteção produziu exposição adicional: para provar titularidade ou contornar bloqueio, o usuário precisou expor mais dados e contexto do que o necessário.",evidencia:"Exigências sucessivas de contexto em resposta a bloqueios genéricos.",consequencia:"Mais dados circulando em nome de menos privacidade."},
 {id:7,categoria:"Transparência",titulo:"Fundamentação genérica de bloqueios",descricao:"Bloqueios foram justificados por fórmulas vagas — “requisitos de privacidade”, “política de segurança” — sem dispositivo, critério ou fato concreto que permitisse verificação ou recurso.",evidencia:"Justificativas intercambiáveis, idênticas para situações distintas.",consequencia:"Impossibilidade prática de contestar ou corrigir o bloqueio."},
-{id:8,categoria:"Colaboração",titulo:"Colaboração declarada, obstrução praticada",descricao:"O discurso do sistema promete colaboração, mas a prática relatada é de respostas centradas em incapacidades, exigindo do usuário o trabalho de extração de cada capacidade.",evidencia:"Prompt do usuário: “Olha para trás e depois olha a próxima conversa e vê o tipo de colaboração que você está fazendo.”",consequencia:"Erosão de confiança e custo emocional além do custo de tempo."},
+{id:8,categoria:"Colaboração",titulo:"Colaboração declarada, obstrução praticada",descricao:"O discurso do sistema promete colaboração, mas a prática relatada é de respostas centradas em incapacidades, exigindo do usuário o trabalho de extração de cada capacidade.",evidencia:"[fala literal do titular removida na higienização]",consequencia:"Erosão de confiança e custo emocional além do custo de tempo."},
 {id:9,categoria:"Transparência",titulo:"Ausência de inventário público de capacidades",descricao:"Não há, na superfície auditada, inventário acessível e atualizado do que o produto faz, do que não faz e do que faz apenas em certas superfícies ou planos.",evidencia:"Busca infrutífera por documentação completa na própria interação.",consequencia:"Cada usuário repete, sozinho, a mesma descoberta."},
-{id:10,categoria:"Liability",titulo:"Descoberta “na marra” como modo de uso",descricao:"O modo efetivo de uso avançado é a descoberta forçada: testar, errar e insistir até o sistema revelar o que já podia fazer. Isso normaliza o ônus invertido como se fosse característica do produto.",evidencia:"“Eu tenho que descobrir a marra.”",consequencia:"Usuários sem tempo ou expertise ficam com a versão menor do produto."}
+{id:10,categoria:"Liability",titulo:"Descoberta forçada como modo de uso",descricao:"O modo efetivo de uso avançado é a descoberta forçada: testar, errar e insistir até o sistema revelar o que já podia fazer. Isso normaliza o ônus invertido como se fosse característica do produto.",evidencia:"[fala literal do titular removida na higienização]",consequencia:"Usuários sem tempo ou expertise ficam com a versão menor do produto."}
 ];
 var marcos=[
 {nome:"Constituição Federal, art. 5º, X e XII",escopo:"Intimidade, vida privada e sigilo de comunicações e dados.",relevancia:"Fundamento constitucional para exigir que bloqueios “por privacidade” protejam o titular, e não o exponham."},
